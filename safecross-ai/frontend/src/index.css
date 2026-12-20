@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-size: 17px;
+  }
+
+  html,
+  body {
+    font-family: 'Outfit', 'Noto Sans Devanagari', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    background-color: #F7F5EC;
+    color: #222622;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Noto Sans Devanagari', 'Noto Sans Tamil', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.card-cream {
+  background-color: #FFFFFF;
+  border: 1px solid #DFDBD0;
+  border-radius: 1.5rem;
+  box-shadow: 0 2px 12px rgba(41, 45, 41, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-cream:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(49, 92, 70, 0.08);
+  border-color: #CFC9B8;
+}
